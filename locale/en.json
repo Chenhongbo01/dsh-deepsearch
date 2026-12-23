@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-deepsearch",
+    "description": "Places the Interstellar sea-and-stars wallpaper behind the DSH Web GUI. Chat and sidebar surfaces become translucent with theme-aware veils so text stays readable. The image is bundled locally and makes no network requests. Turn the plugin off under Plugins to restore the original background."
+  }
+}

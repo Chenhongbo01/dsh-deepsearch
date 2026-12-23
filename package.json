@@ -1,0 +1,56 @@
+{
+  "name": "dsh-deepsearch",
+  "version": "1.0.0",
+  "description": "Interstellar sea-and-stars background for the DeepSeek Harness Web GUI, with theme-aware translucent surfaces and read-friendly veils.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/background.webp",
+    "assets/background.jpg",
+    "assets/icon-180.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "background",
+    "wallpaper",
+    "interstellar",
+    "theme"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenhongbo01/dsh-deepsearch.git"
+  },
+  "homepage": "https://github.com/chenhongbo01/dsh-deepsearch#readme",
+  "bugs": {
+    "url": "https://github.com/chenhongbo01/dsh-deepsearch/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
