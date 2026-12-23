@@ -1,7 +1,7 @@
 {
   "name": "dsh-deepsearch",
   "version": "1.0.0",
-  "description": "Interstellar sea-and-stars background for the DeepSeek Harness Web GUI, with theme-aware translucent surfaces and read-friendly veils.",
+  "description": "An Interstellar sea-and-stars background for the DeepSeek Harness Web GUI, made as a fan tribute to the film, with theme-aware translucent surfaces and read-friendly veils.",
   "type": "module",
   "main": "index.js",
   "exports": {
