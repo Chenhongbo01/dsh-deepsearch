@@ -29,6 +29,15 @@ html[data-dsh-deepsearch] body {
   background-image: none !important;
 }
 
+/* The host paints the same canvas colour on the frame, centre column and
+   sidebar wrapper. Clearing those extra layers leaves one translucent surface
+   per region, so the wallpaper is not washed out by stacked white/dark veils. */
+html[data-dsh-deepsearch] .mP3x-q_frame,
+html[data-dsh-deepsearch] .mP3x-q_centerCol,
+html[data-dsh-deepsearch] .mP3x-q_sidebarCol {
+  background: transparent !important;
+}
+
 #dsh-deepsearch-backdrop {
   position: fixed;
   inset: 0;
@@ -53,8 +62,8 @@ html[data-dsh-deepsearch] body {
 
 /* Light theme: translucent milky canvas + sidebar, image still clearly visible. */
 html[data-dsh-deepsearch] body:not([data-ds-dark-theme]) {
-  --dsw-alias-bg-base: rgba(250, 252, 255, 0.32) !important;
-  --dsw-specific-sidebar-fill: rgba(248, 250, 252, 0.44) !important;
+  --dsw-alias-bg-base: rgba(250, 252, 255, 0.40) !important;
+  --dsw-specific-sidebar-fill: rgba(248, 250, 252, 0.40) !important;
 }
 
 html[data-dsh-deepsearch] body:not([data-ds-dark-theme]) #dsh-deepsearch-backdrop::after {
@@ -66,8 +75,8 @@ html[data-dsh-deepsearch] body:not([data-ds-dark-theme]) #dsh-deepsearch-backdro
 /* Dark theme: deep translucent slate canvas; the 0.56 base plus the dark veil
    keeps light text legible even over the bright sun area of the picture. */
 html[data-dsh-deepsearch] body[data-ds-dark-theme] {
-  --dsw-alias-bg-base: rgba(7, 12, 19, 0.56) !important;
-  --dsw-specific-sidebar-fill: rgba(5, 10, 17, 0.64) !important;
+  --dsw-alias-bg-base: rgba(7, 12, 19, 0.52) !important;
+  --dsw-specific-sidebar-fill: rgba(5, 10, 17, 0.48) !important;
 }
 
 /* A little more separation for the dark theme's sidebar while keeping its glass look. */
