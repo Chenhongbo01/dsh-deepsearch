@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "dsh-deepsearch",
-    "description": "Places the Interstellar sea-and-stars wallpaper behind the DSH Web GUI as the author's tribute to their love of the film. Chat and sidebar surfaces become translucent with theme-aware veils so text stays readable. The image is bundled locally and makes no network requests. Turn the plugin off under Plugins to restore the original background."
+    "description": "Places the Interstellar sea-and-stars wallpaper behind the DSH Web GUI as the author's tribute to their love of the film, with a background-intensity slider under Settings → Interstellar background. Chat and sidebar surfaces become translucent with theme-aware veils so text stays readable. The image is bundled locally and makes no network requests. Turn the plugin off under Plugins to restore the original background."
   }
 }

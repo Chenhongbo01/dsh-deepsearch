@@ -16,6 +16,17 @@
 - **可读性蒙版**：壁纸上叠加一层随主题变化的柔和渐变，在底部和太阳高亮区域更明显。
 - **纯本地**：图片以 WebP data URL 内嵌进客户端模块，不依赖网络、CDN 或本地服务器，也不读取会话内容。
 
+## 背景浓淡调节
+
+在 DSH 的 **设置 → 星际背景** 里拖动「背景浓度」滑块（0–100%）：
+
+- 向左：界面更柔和、更淡；
+- 向右：壁纸更清晰、更浓；
+- 也可以点「柔和 / 标准 / 清晰」三个预设；
+- 修改立即生效，并保存在本机（localStorage），重启后保留。
+
+默认值是 50%，也就是上面效果图里的样子。设置项只改变画布和侧栏的半透明程度，不会改动卡片、输入框和弹层。
+
 ## 水印处理
 
 - 去掉了右下角的抖音号水印（“抖音号：heywo0ds”），用周围的海浪纹理做了带羽化的纹理替换，不是简单涂黑或模糊。
@@ -40,6 +51,7 @@ dsh plugin --profile desktop add github:Chenhongbo01/dsh-deepsearch
   2. 向 `<head>` 插入一段样式，让 `html`、`body` 透明，并把 `--dsw-alias-bg-base` / `--dsw-specific-sidebar-fill` 改成当前主题下的半透明色；
   3. 在 `document.body` 末尾挂一个 `aria-hidden` 的固定定位背景层 `#dsh-deepsearch-backdrop`，并把内嵌的 WebP 设为它的 `background-image`。
   4. 卸载 / 热重载时移除背景层与样式，并恢复 `<html>` 属性。
+- 另外通过 `settings.section` 插槽注册「星际背景」设置页，滑块值写入 `localStorage` 的 `dsh-deepsearch.strength`，并映射到当前浅色 / 深色主题的半透明透明度。
 - `assets/background.webp`：内嵌进 `client.js` 的图片资源。
 - `src/client.template.js`：客户端源码模板。
 - `scripts/build-client.mjs`：构建脚本，把 WebP 转成 data URL 后替换模板里的占位符，生成 `client.js`。
