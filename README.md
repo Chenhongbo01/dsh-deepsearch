@@ -2,7 +2,7 @@
 
 把《星际穿越》（Interstellar）的星空、海面和宇航员铺成 DeepSeek Harness（DSH）Web GUI 的背景。界面本体保持当前主题，只是聊天区与侧栏会变成半透明，让壁纸透出来；浅色主题叠浅色蒙版，深色主题叠深色蒙版，文字仍然可读。这也是作者对《星际穿越》的热爱与致敬。
 
-![背景原图](assets/background.jpg)
+![在 DSH 插件市场中启用 dsh-deepsearch 后的背景效果](assets/screenshot-1.jpg)
 
 ## 作者的话
 
@@ -15,6 +15,8 @@
 - **只透明化“画布”**：只覆盖 `--dsw-alias-bg-base` 和 `--dsw-specific-sidebar-fill` 两个画布类颜色；卡片、输入框、菜单、弹窗、气泡等抬起的表面保持当前主题不透明，避免正文透进浮层。
 - **可读性蒙版**：壁纸上叠加一层随主题变化的柔和渐变，在底部和太阳高亮区域更明显。
 - **纯本地**：图片以 WebP data URL 内嵌进客户端模块，不依赖网络、CDN 或本地服务器，也不读取会话内容。
+
+![dsh-deepsearch 壁纸原图](assets/background.jpg)
 
 ## 背景浓淡调节
 
